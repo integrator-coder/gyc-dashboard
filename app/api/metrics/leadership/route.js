@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import pkg from 'pg'
+import { prisma } from '@/lib/db'
 import { getFinanceMetrics } from '../finance/route'
 import { getChurnMetrics } from '../churn/route'
 import { getDunningMetrics } from '../dunning/route'
@@ -19,7 +20,24 @@ const SNAPSHOT_MAX_AGE_HOURS = 1
 // Increment whenever a bundled source changes meaning or shape. This forces
 // pre-change LeadershipSnapshot rows to refresh instead of serving stale cards
 // for up to an hour after a deploy.
-const BUNDLE_SCHEMA_VERSION = 3
+const BUNDLE_SCHEMA_VERSION = 4
+
+async function getClientFootprint() {
+  const liveClients = await prisma.clientProfile.findMany({
+    where: {
+      OR: [
+        { status: { equals: 'active', mode: 'insensitive' } },
+        { status: { equals: 'live', mode: 'insensitive' } },
+      ],
+    },
+    select: { locationCount: true },
+  })
+
+  return {
+    liveClients: liveClients.length,
+    locations: liveClients.reduce((sum, client) => sum + (client.locationCount ?? 1), 0),
+  }
+}
 
 async function ensureTable() {
   await pool.query(`
@@ -70,6 +88,7 @@ async function fetchLiveBundle() {
     salesAnalysis: getSalesAnalysisMetrics,
     clientHealth: getClientHealthMetrics,
     cx: getCxMetrics,
+    clientFootprint: getClientFootprint,
   }
 
   const entries = Object.entries(sources)

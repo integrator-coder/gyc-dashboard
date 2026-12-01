@@ -185,6 +185,7 @@ export default function LeadershipPage() {
   if (error) return <div className="p-6 text-rose-300">Error: {error}</div>
 
   const { finance, dunning, sales, leads, dealSize, newBusiness, clientHealth } = data
+  const clientFootprint = data.clientFootprint || {}
   const { metrics, todayCash, yesterdayCash, avg7, latestChurn, nrr, qStats, alerts } = derived
   const latestChurnPeriod = `${latestChurn?.month || 'Latest month'}${data.churn?.latestMonthIsPartial ? ' MTD' : ''}`
   const lateralTotals = data.churn?.lateralMovements?.totals || {}
@@ -333,6 +334,8 @@ export default function LeadershipPage() {
       </div>
 
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-5">
+        <Card label="Live Clients" value={fmtMaybeN(clientFootprint.liveClients)} />
+        <Card label="Locations" value={fmtMaybeN(clientFootprint.locations)} />
         <DualMetricCard
           label="Contracted MRR"
           primaryValue={fmt$(metrics?.mrrContracted || metrics?.mrr)}
