@@ -110,6 +110,40 @@ const locations = [
 
 const calls = [
   {
+    date: 'December 3, 2026',
+    type: 'Growth Working Session — LSA Pilot + Corporate Transition',
+    attendees: 'Zu Vuong (GYC Blueprint) · Kate Latham (Primrose Burlington/Woburn/Chelmsford)',
+    duration: '39 minutes',
+    summary: 'M3 accidentally re-triggered Kate\'s onboarding flow, but the session produced a meaningful growth plan. Kate approved testing Google Local Services Ads under the franchisees\' independent legal entities, reported that SEO/AIO/GBP now generate 52% of leads versus 27% when GYC started, and identified Primrose\'s interim-CEO transition as a potentially favorable corporate outreach window.',
+    topics: [
+      { heading: 'Google LSA / Search Pilot Approved', detail: 'Kate approved an attempt to create Google advertising infrastructure under each franchisee legal entity and DBA. Zu collected initial intake data and plans to start around $200 per location after Christmas for January demand. If LSA verification cannot work without direct GBP control, the fallback is Google Search ads.' },
+      { heading: 'Corporate Leadership Transition', detail: 'Primrose is private-equity owned and operating under a temporary CEO after former CEO David Berg departed following a late-stage cancer diagnosis. Kate believes the interim CEO is less tied to legacy partnerships and said now may be a very good time for Bruce to open a conversation. She will locate and share the CEO\'s contact information.' },
+      { heading: 'GYC Organic Visibility Impact', detail: 'Total leads have declined steadily since August, but Kate\'s manual attribution shows SEO/AIO/GBP sources growing from roughly 27% of leads when GYC started to 52% last month. Website forms retain source data and school staff ask phone leads how they heard about the school.' },
+      { heading: 'Corporate Ad Restrictions Tightened', detail: 'Another regional Primrose reportedly got in trouble for having a parent run social ads. Kate\'s defense is that GYC publishes organically and then boosts posts, which schools are allowed to do. Corporate-approved Drive Social is the only path for local Google ads, but Kate refuses to fund non-customizable copy and imagery she considers poor.' },
+      { heading: 'Franchisee-Controlled Assets', detail: 'Burlington operates as STARZ Learning Corporation, Chelmsford as ARCH Learning Corp, and Woburn as Douglas Learning Corp, each doing business as its Primrose location. Curt Van Emon is an owner across all three. The franchisees also control primroseburlington.com, primrosechelmsford.com, and primrosewoburn.com through GoDaddy; the domains currently redirect to corporate pages.' },
+      { heading: 'Yext / GBP Workaround', detail: 'Direct GBP manager access remains blocked, but Kate authorized GYC to use the schools\' Yext login. Yext permits Google Business Profile posting and provides more data than GYC previously expected. Zu will obtain the login from Sebastian and test what can be operated through it.' },
+      { heading: 'M3 Publishing Setup', detail: 'Kate had already scheduled a Kindergarten Showcase post in M3. Zu enabled test auto-generation for Facebook and Instagram, showed how media pulls from the image optimizer, and asked Kate to clean and separate assets by location. The same preferences still need to be configured for Woburn and Chelmsford.' },
+      { heading: 'ProCare to LineLeader Migration', detail: 'Primrose announced it will end its ProCare partnership and move to LineLeader by the next school year, sometime before September 2027. Exact timing is unknown. This could improve reporting and create a future CRM integration opportunity.' },
+      { heading: 'Tour Analyzer Blocker', detail: 'Kate still has no campus-visit recordings. Rachel and Mackenzie promised voice recordings but have not delivered them, so Tour Analyzer work remains blocked.' },
+    ],
+    quotes: [
+      '"Last month it was like 52% of our leads were from those sources, up from 27% when we first started with you guys." — Kate Latham',
+      '"Now is potentially a very good time for that." — Kate Latham, on outreach to Primrose\'s interim CEO',
+      '"I\'m not willing to spend our marketing dollars with [Drive Social], because we\'re not able to customize any of the copy, any of the imaging." — Kate Latham',
+      '"Let me know what you need as far as paperwork, and I can get it over to you." — Kate Latham',
+    ],
+    actionItems: [
+      { text: 'Zu: Send LSA verification checklist and create M3 document-upload tasks', done: false },
+      { text: 'Kate: Supply owner ID, registrations, childcare licenses, insurance documents, and current liability insurer', done: false },
+      { text: 'Zu: Obtain Yext login from Sebastian and test GBP posting / LSA usefulness', done: false },
+      { text: 'Kate: Find and share the interim Primrose CEO contact information', done: false },
+      { text: 'Bruce/GYC: Decide whether to approach the interim CEO during the leadership transition', done: false },
+      { text: 'Kate/Rachel/Mackenzie: Supply campus-visit recordings for Tour Analyzer', done: false },
+      { text: 'Kate/Zu: Configure M3 social calendars for Woburn and Chelmsford and clean location image folders', done: false },
+      { text: 'GYC: Prepare January kindergarten-enrollment creative options', done: false },
+    ]
+  },
+  {
     date: 'June 23, 2026',
     type: 'Corporate C-Suite Pitch',
     attendees: 'Sebastian Estrada (GYC), Bruce Spurr (GYC CEO), Kate Latham, Rachel Van Emon, Greg Foglesong (CCO, Primrose Corporate), Andrea Freeman (VP Marketing, Primrose Corporate)',
@@ -1534,6 +1568,618 @@ export default function PrimroseHubClient() {
             </button>
             {transcriptsOpen && (
               <div className="p-6 pt-0 space-y-6">
+
+                {/* December 3, 2026 — Growth Working Session */}
+                <div style={{background:'#fff',border:'1px solid #e8eadf',borderRadius:8,overflow:'hidden'}}>
+                  <div style={{background:'#f0f3e8',padding:'12px 16px',borderBottom:'1px solid #e8eadf'}}>
+                    <div style={{fontWeight:700,fontSize:14,color:'#5e6738'}}>December 3, 2026 — LSA Pilot + Corporate Transition</div>
+                    <div style={{fontSize:12,color:'#374151',marginTop:2}}>Zu Vuong (GYC) · Kate Latham (Primrose)</div>
+                  </div>
+                  <pre style={{fontFamily:'Poppins, sans-serif',fontSize:12,color:'#1f2937',lineHeight:1.8,padding:'16px',whiteSpace:'pre-wrap',wordBreak:'break-word',background:'#fafafa',margin:0}}>{`[Full Zoom transcript — 39 minutes]
+
+Zu Vuong: Good morning!
+
+Kate Latham: How are you?
+
+Zu Vuong: I'm good, how are you?
+
+Kate Latham: We will.
+
+Zu Vuong: All right, sorry, I'm just closing some tabs, I'm sure, as you… Yes. What am I even working on online? Okay. Sounds good. Okay, so you booked this meeting, did you… is it because of the email that you got?
+
+Kate Latham: Something in M3 made me do this, so here I am.
+
+Zu Vuong: Something in M3 made you do this.
+
+Kate Latham: When I logged in this week, I only did it for Burlington, so maybe it's still in the workspace for one of the other schools. No…
+
+Zu Vuong: Why would it… I mean, I'm glad we're chatting anyway.
+
+Kate Latham: Yeah, there was a new, like, right on the homepage, a pop-up across the top that had me fill in,
+
+Zu Vuong: The intake? Again…
+
+Kate Latham: questions, not necessarily questions, very general prompts, I guess, actually, I should say. And then at the end, it took me to a scheduling screen, and I could not finish the part on M3 until it somehow internally confirmed that I had booked this meeting.
+
+Zu Vuong: Okay, I feel… I'm sorry, I feel like our system, like, booted you back into an onboarding status.
+
+Kate Latham: Fair enough.
+
+Zu Vuong: You're like, why am I doing this again? Okay. Wait, then where did your form submission go, then? Let me see. I mean, it doesn't really matter at this point, but… Yep, there you did. November 30th. Look at you go.
+
+Kate Latham: I'll do whatever it tells me, clearly.
+
+Zu Vuong: No, I love that. I love that you're using it so much. Okay, well… Either way, I was actually… we were actually chatting internally, though, because one of the things that we've been talking about, I mean, Bruce's birthday was, like, basically Black Friday, and he's really wanting everyone to have a really successful January enrollment. And I know with you guys, we're a little bit limited by corporate, but we were like, is there any chance that you think there's worth having a conversation with corporate to see if we can help you run some local service ads? Or even getting access to your Google business profile, because there's those, like, two components.
+
+Kate Latham: Yeah. I mean, I think we can definitely try. I'm a little… a little bit hesitant, just because recently we did learn, there's another program in the area. I don't think they're working with you guys. It sounds like they had… maybe, like, a parent who does, like, social media-based advertising, who was doing their social media ads for them, and they got in trouble with corporate because, Apparently, nobody else is supposed to be running ads. if a school is running ads on Facebook, it has to be through Whatever the…
+
+Zu Vuong: Corporate account.
+
+Kate Latham: Stupid. vendor is that corporate has, I can't remember who it is.
+
+Zu Vuong: Is it Rose Marketing? No.
+
+Kate Latham: No,
+
+Zu Vuong: Okay, so it's more of that issue, as in, like, competition, or…
+
+Kate Latham: So, and, like, I am ready to… we are allowed… internal schools are allowed to boost their own posts, which is technically what you guys are doing.
+
+Zu Vuong: Yeah. So… Yeah.
+
+Kate Latham: That's gonna be my… if anybody has anything to say to us, that's what they're gonna hear from me. But yeah, I…
+
+Zu Vuong: Sorry, because we're posting it as an organic post.
+
+Kate Latham: Exactly.
+
+Zu Vuong: And then boosting it through your… yeah, okay.
+
+Kate Latham: Yep, so that, I think, perfect workaround. So I don't know what the response will be that we will get, but I am absolutely open to asking. I'm actually… I have a meeting with our marketing… consultant next week? Okay. So I will absolutely talk to him about that.
+
+Zu Vuong: Yeah, so essentially… Because I don't think they're doing… I don't even think corporate has maybe tested local service ads for you guys. Right. Or even search. Because if you guys want to do Google Ads, how would you do it?
+
+Kate Latham: So, we would have to, hire the…
+
+Zu Vuong: Oh, the marketing vendor, yeah, okay.
+
+Kate Latham: that corporate has approved, and they do it. So right now, the only… there are, corporate is running national ads on, like, Google, for example, and so we will… we do get leads from those, But… yeah, there's nothing specifically for us running, and we're not… it's… oh, it's Drive Social is the marketing company. And I'm just… I'm not willing to spend our marketing dollars with them, because we have… we're not able to customize any of the copy, any of the imaging, it's all comes straight from corporate, and it's… crap, so I'm not… Not, we're not gonna do it.
+
+Zu Vuong: Okay. Because that's, yeah, Barus was kind of… actually, he was in… I think he was at a conference or something, he was just like, I'm close to the CEO, or not close, but he's like, I'm in proximity to the CEO of… Primrose, and then he was like, I'm hoping to be able to tap him on the shoulder to see if we can have, like, start a conversation about, like, especially having you guys be our, like, a bit of a pilot for… Yeah.
+
+Kate Latham: I think if he was… so, Primrose Corporate is in an interesting situation right now. So, our former CEO, David Berg, was diagnosed with late-stage cancer, and, like, basically… left in a day. And so, Primrose… school franchising company is not privately owned anymore. We haven't been for a few years. We're owned by private equity, basically. And so, the private equity company right now has a temporary CEO in place while they look for a permanent CEO. So the temporary CEO has no…
+
+Zu Vuong: So…
+
+Kate Latham: Commitment to any of the…
+
+Zu Vuong: partnerships.
+
+Kate Latham: You know, so I think now is an interesting time, if he was able to, You know, yeah, strike up a conversation.
+
+Zu Vuong: conversation.
+
+Kate Latham: now is… probably the… the CEO we have in place at the moment is the least tied to, like, sort of the primrose way.
+
+Zu Vuong: Okay.
+
+Kate Latham: So…
+
+Zu Vuong: Would you be able to share their contacts?
+
+Kate Latham: Yeah, let me, I am sure I have their email somewhere, So I will find that, and…
+
+Zu Vuong: I wonder if there's a way to tactfully be like, we've been working with… Right. Like, Kate and team.
+
+Kate Latham: Right.
+
+Zu Vuong: In a subtle way, without overstepping on people's toes.
+
+Kate Latham: Yeah.
+
+Zu Vuong: And we just want to be able to help them.
+
+Kate Latham: Right. Okay. Yeah, no, I think that would be… Now is potentially a very good time for that.
+
+Zu Vuong: Yeah, because everything is related in Japanese.
+
+Kate Latham: I'll find that email, get it over to you.
+
+Zu Vuong: Okay, perfect, because I think that, yeah, January's coming up, and we're just like, how do we… Try to move the needle on this.
+
+Kate Latham: And I mean, then, worst comes to worst, what we can do… I'm pretty sure I have given you guys the login information to Yext.
+
+Zu Vuong: Let me get that from Sebastian.
+
+Kate Latham: You can log in as us. Yeah. And we do have access to post,
+
+Zu Vuong: to the Google Business Profile and stuff like that. Yeah, we did see that. Like, there was, like, an impro- we were like, oh, all of a sudden, we're like. There's actually a little bit more access and a little bit more data that we can see without directly going into the account.
+
+Kate Latham: Yeah, so… I mean, totally fine with you guys using our login and going in there and doing whatever,
+
+Zu Vuong: Okay.
+
+Kate Latham: fine.
+
+Zu Vuong: Okay, and my follow-up question would be, in terms of, like, the ownership document for your… your school, like, would your name, or you guys have your name on, like, the insurance documents and the… Because I was without overstaffing, I was like, technically, we could probably set up an ad account under your name.
+
+Kate Latham: Yeah, yeah.
+
+Zu Vuong: Google ad account, yeah.
+
+Kate Latham: So it's… Well, that's true, too, because we're… so, yes, with Primrose, we are Primrose School of Burlington, but our legal entity, which Primrose has nothing to do with, is STARS Learning Corporation. So that is a… like, that is our registered business. We're STARS Learning Corporation doing business as Primrose School of Burlington.
+
+Zu Vuong: And that's on official paperwork as a DBA, okay.
+
+Kate Latham: everything. Like, our employees get their paychecks from STARS.
+
+Zu Vuong: stars.
+
+Kate Latham: We pay taxes from STARS Learning Corporation.
+
+Zu Vuong: Interesting.
+
+Kate Latham: I never thought of that. That's a… and each school has their own…
+
+Zu Vuong: like, legal entity that does business, a DBA as Primrose. Because, yeah, technically, as long… because that's really what we would need to create a Google Ad account, as long as it has the owner's name, the school, or the DBA, and… In principle, you could create, and it wouldn't necessarily compete with.
+
+Kate Latham: Right.
+
+Zu Vuong: rows, because it's not the same. The account, ad account, or anything.
+
+Kate Latham: I'm very open to that, and I… yeah, that would be… Awesome.
+
+Zu Vuong: I mean, pardon me, it's like, do we just, like, try it?
+
+Kate Latham: Yeah, yeah.
+
+Zu Vuong: Yeah?
+
+Kate Latham: Let me know what you need as far as paperwork, and I can get it over to you.
+
+Zu Vuong: Okay, perfect, because you haven't done any… you yourself haven't set up any, like, ad accounts, Google ad accounts.
+
+Kate Latham: No.
+
+Zu Vuong: Okay, yeah. Basically, we just need, like, a driver's license, a tax document. I can send this all to you via email, too, but, like, a tax document that has, your name, owner's name, the DBA, And… I think that's really it, as long as it matches. And then insurance document, and then license.
+
+Kate Latham: Okay?
+
+Zu Vuong: And as long as it has that, then I think we're… actually okay to…
+
+Kate Latham: Okay.
+
+Zu Vuong: Try it.
+
+Kate Latham: Cool.
+
+Zu Vuong: Oh, why not?
+
+Kate Latham: Yeah, yeah, I love that. Okay.
+
+Zu Vuong: Yeah, and that way we can kind of run ads and or… and, like, at the very least, do the local service ads, because I think that'll be something that might be interesting. So you actually get calls, and you get charged by the calls, and it'll be… you can track it… you can track it through your CRM, right?
+
+Kate Latham: That's a good question.
+
+Zu Vuong: Like, the phone number that you guys have right now out in the… out in the ether, does that track… if somebody calls that number, does that get recorded?
+
+Kate Latham: Yo.
+
+Zu Vuong: Oh, okay.
+
+Kate Latham: When a lead calls into the school, what happens is that whoever answers the phone takes their information and puts it into ProCare as a manual lead.
+
+Zu Vuong: Okay.
+
+Kate Latham: Yes.
+
+Zu Vuong: Okay, either way, that's still not bad, because, the way local service ads work is, Google records the call. So either way, you'll get the phone number, you'll be able to listen to the call.
+
+Kate Latham: Oh, cool.
+
+Zu Vuong: Cause it should… it only charges you for a valid lead.
+
+Kate Latham: Yeah.
+
+Zu Vuong: So if somebody… if it's a wrong number, you won't get charged, and you can, like, monitor it, so you can actually hear the recording, too. And then, yeah, if they manually input it, then you can actually track that entire journey. And ideally, what we've been finding is, like, it's… been a little bit more easy as an ROI tracking, because you can literally track that number all the way to enrollment, hopefully, and then also see, right? Being like, where are the gaps right now in terms of the sales funnel? Like… we got this late, but, like, why can't we close it? Or, like, why can't… yeah.
+
+Kate Latham: Absolutely. Cool. Okay.
+
+Zu Vuong: Okay, cool. Alright, so, what we'll do then is let me send you some information and get that set up. Actually, you know, let me just see what else I might need from you.
+
+Kate Latham: Okay.
+
+Zu Vuong: Ta-da, click. Otherwise, how have you guys been doing?
+
+Kate Latham: Well, we did see a dip in leads, this past month, They've actually… since August, leads have steadily declined, but… at the same time, the amount of leads… because I manually track since… corporate doesn't give us a way to do it. I manually track the leads that are produced from SEO, AIO, our Google business profile. And so, though… overall leads are decreasing, the percentage of our leads that are coming from AIO, SEO, and our Google Business Profile are… have been increasing, to where, I think last month it was, like, 52% of our leads were from those sources, up from 27% when we first started with you guys. That's good.
+
+Zu Vuong: That's good. And that's great that you're tracking… you're able to track that source, because, yeah, that is good, because, I mean, things are working, but yeah, it might just be, in general, volume. Right. Of… search. Right. And I think Massachusetts is hard, I feel like. I remember that, like, I just remember, yeah. Massachusetts in general is hard.
+
+Kate Latham: Yeah, yep.
+
+Zu Vuong: Okay, let me pull up… Can you… are you… okay, actually, let me check your M3. Are you putting that data into that funnel?
+
+Kate Latham: I do, it doesn't… I mean, that's just, like, all of our leads. I don't think there's a spot where I can put… yeah, the specific lead sources, but all… yes, I do put all of.
+
+Zu Vuong: All the leads, okay, in general in there. Okay.
+
+Kate Latham: That means the registrations, yep, all of that I put in there.
+
+Zu Vuong: Because when you're… when you're tracking sources, you're manually doing that just by… based on, like, how they filled out the form, like, how did you hear about us, or, like…
+
+Kate Latham: So if it comes in through our website… Yeah. Is tracked where they originated from.
+
+Zu Vuong: Oh, okay, perfect, you can't dissect that.
+
+Kate Latham: GPT, I can see if it was, you know, our Google Business Profile appointment link in our Instagram bio, and then I have trained our team that when they're taking lead calls, they're always asking.
+
+Zu Vuong: Where did you hear?
+
+Kate Latham: us, yeah. And so then I'm able to see…
+
+Zu Vuong: Okay. Make a copy… I'm just gonna just pull up our LSA intake form and collect any information I can right now. Okay, let me share my screen. Sorry, this one… okay. Alright. Because we're doing it for two locations. I'm just gonna do this, cool. Oh, I do. Okay. Would it be your name on the documents?
+
+Kate Latham: No, let's do… so, Kurt, C-U-R-T, And then VAN, V-A-N, space E-M-O-N, and he's listed for all the schools as one of the owners, so that's… you can use him for everything.
+
+Zu Vuong: And then legal business name is…
+
+Kate Latham: S-T-A-R-Z. learning core.
+
+Zu Vuong: Again, DBA, Primrose, Burlington.
+
+Kate Latham: Morse School of Burlington, yep.
+
+Zu Vuong: Burlington… Oh god, how do I spell this? Champs? Champs? Champs?
+
+Kate Latham: Yeah.
+
+Zu Vuong: Or…
+
+Kate Latham: Yes, and that one is, that's not SARS learning. What the heck is…
+
+Zu Vuong: Oh, it's not the same, huh?
+
+Kate Latham: No, no, they're 3 separate ones.
+
+Zu Vuong: Oh, okay, okay, okay.
+
+Kate Latham: Hold on, I don't know what is happening. Oh, it's ARCH, A-R-C-H Learning Corp.
+
+Zu Vuong: A-R-C-H. Okay, perfect.
+
+Kate Latham: And then Ubern is Douglas Learning Corp.
+
+Zu Vuong: Oop. Oh. Douglas. Oops, cat. And all with Kurt under there. Okay, perfect. Okay, so the addresses I can populate, because we have that, that's perfect. Business number can populate this, that's fine. Business start year.
+
+Kate Latham: Okay, Burlington was 2014.
+
+Zu Vuong: Okay.
+
+Kate Latham: Chelmsford? Okay, so Arch, we bought, and that was… Oh, you're really testing me here. 2022?
+
+Zu Vuong: All good, all good, if we need to.
+
+Kate Latham: As, Woburn was… 2021… And so, no, Chelmsford was later then. Chelmsford must have been 2023, because there was more than just a year in between.
+
+Zu Vuong: You know what? We put this in… oh, we don't have access to your Google Business Profile.
+
+Kate Latham: It's true. Oh, I do, though. Hold on, let me… Oh, though you know what, it's… well, it'll be right for everywhere but Chelmsford.
+
+Zu Vuong: Gdp, yes, fully verified. We're gonna say no… Wait, why do we… Nice. Would you guys be open to search ads? I just have this thought, I know we have to have some access to GBP, we'll see if we can use whatever we have in Yext. But… If not… If they, for whatever reason, maybe we can always pivot to, like, search ads.
+
+Kate Latham: Yeah, okay, okay.
+
+Zu Vuong: Okay, and the website era. While you're looking at that… Burlington… Amazing. Okay. That's really just by name, CHEMSBERD… That's not it.
+
+Kate Latham: our purchase of Chelmsford was finalized in 2024.
+
+Zu Vuong: Oh, okay.
+
+Kate Latham: We started it in 2023, but it was finalized 2024. So that was when Arch Learning Company started then, technically.
+
+Zu Vuong: Okay, perfect. Page not found.
+
+Kate Latham: If you do… so we own the domains, I don't know if that matters, but if you do Primroseburlington.com, PrimroseChelmsford.com, and PrimroseWoburn.com, we own those domains and have whatever access via GoDaddy to… Do things with… some things with them.
+
+Zu Vuong: Oh, interesting! And it just redirects right now, right? Like, that's really what we have, okay. Okay, that's actually a good thought, I actually don't know. Chum… okay, I also didn't… there's missing an L. Chelms… It's weird. Congrat. And then… burn. Let's see, those are you guys. Okay, perfect. Okay, so business license and registration…
+
+Kate Latham: Okay, so that you need for…
+
+Zu Vuong: So, well, yeah. So if you can just send a copy over… That would be great. And the name of the provider of the general liability insurer?
+
+Kate Latham: Oh, I'm so sorry, hold on one minute, let me…
+
+Zu Vuong: tips? In the meantime…
+
+Kate Latham: Oh no, name's not there, hold on. I can't, let me get back to you, because I want to make sure I give you our current company… For the general liability insurance, yeah. Let me get back to you about that one, because…
+
+Zu Vuong: cut.
+
+Kate Latham: I have… what'd I have? is from 2025, so I just want to make sure this is still the same company, and that we didn't change over the past… Yeah.
+
+Zu Vuong: Okay, sounds good. Yeah, so we'll just, I'll, I'll put an M3 task for you for the business license.
+
+Kate Latham: Yeah.
+
+Zu Vuong: The registration, and then the general liability insurer.
+
+Kate Latham: Yep.
+
+Zu Vuong: Actually, all this information, really. You don't have.
+
+Kate Latham: Okay.
+
+Zu Vuong: Not necessarily. Yeah, okay. But in general… what is this? Drop down? You have an insurance document ready, yes. Across the board, we just need the actual info. Worker comp required in your state, yes.
+
+Kate Latham: Yeah, and then we have that as well.
+
+Zu Vuong: And then worker comp document ready, yes. License insurance… And then, do you have a license for childcare and preschool?
+
+Kate Latham: It is just one license in the state of Massachusetts.
+
+Zu Vuong: Oh, okay, perfect.
+
+Kate Latham: Great.
+
+Zu Vuong: Okay, and then background checks. Number of field workers requiring a check?
+
+Kate Latham: Yeah, every, every, every single employee.
+
+Zu Vuong: Okay. Which is about how many?
+
+Kate Latham: Let's see, I can give you the exact numbers…
+
+Zu Vuong: And everyone's background checks are complete, I'm assuming, yes.
+
+Kate Latham: So for Burlington, that is 34 people.
+
+Zu Vuong: Okay.
+
+Kate Latham: For Chelmsford, that is 41 people.
+
+Zu Vuong: Yep.
+
+Kate Latham: And then for Woburn… oh, also 41 people.
+
+Zu Vuong: Okay… Targeting and budget. Okay, we kind of went through this during the Onboarding. I can see if I can find my notes again. But this is just more for, like. LSAs are interesting, they do it by zip codes. We can quickly pull up a map. I think we might have it in your GBP too, right? Like, the Yex…
+
+Kate Latham: Yes, we did update that.
+
+Zu Vuong: We did update that, right? Okay. Okay, you know what, I think we can pull it from that, so I don't, like, I won't worry about that, the service areas. Business hours must mirror GBP.
+
+Kate Latham: That's 7.30 to 5.30 at all three schools.
+
+Zu Vuong: 3 to 5.30… Okay, great. Yeah, we… normally for LSAs, we're suggesting 200 to start.
+
+Kate Latham: together.
+
+Zu Vuong: And then we can bump it up to… If we want to in January, or, like, after… right after Christmas, so we can maximize that. But we'll turn it off, if you want… if we want to get started. It'll take us some time to get started, but ideally we'll start it after Christmas. Okay. We, Yeah, and then we can see how that goes. Programs to target, I'm assuming, all programs? Yeah. You guys don't have infants, do you?
+
+Kate Latham: We have infants through kindergarten, yeah.
+
+Zu Vuong: Infants, toddlers…
+
+Kate Latham: infants, toddlers… I don't know if you want the… from Rose-specific.
+
+Zu Vuong: Toddlers… no, I think this is more, the more generation for toddler, pre-K, preschool. Pre-K.
+
+Kate Latham: Okay, and kindergarten.
+
+Zu Vuong: Kindergarten. Okay, great. Anything else to know? I don't think so. Do you have an MCC Google account? No. Because we'll be creating one for you guys. Okay, cool. So yeah, really, we just need the business registration license information. I'll send you the information for that, and I'll drop that into M3. We have the service areas in your GBP and Yext. If not through our other notes. Okay, I think we're good.
+
+Kate Latham: Exciting, okay.
+
+Zu Vuong: Yeah, let's, let's see.
+
+Kate Latham: Alright.
+
+Zu Vuong: Let's see if we can get this done. So, I'll send you the information of what documents we need, just copies of, and then I'll drop that in M3. You can attach it in M3 and just ping me.
+
+Kate Latham: Okay.
+
+Zu Vuong: There, or, or just send a quick email to Awesome.
+
+Kate Latham: Okay, perfect.
+
+Zu Vuong: And then… I think… what are… I mean, you're so on top of your tasks.
+
+Kate Latham: Except for these tour ones, because I need the recordings from Rachel and Mackenzie and their.
+
+Zu Vuong: Are you doing them?
+
+Kate Latham: Avoiding me, yes, I talked to them last week about.
+
+Zu Vuong: Recording it?
+
+Kate Latham: A voice memo, so, they promised me this week they would, so we'll see.
+
+Zu Vuong: Okay, because, yeah, I'm curious, because you saw… did you see the tour analyzer?
+
+Kate Latham: They did.
+
+Zu Vuong: Yeah. Did you have… you didn't have a copy of… you didn't have a recording of anything so far?
+
+Kate Latham: Not yet, yeah.
+
+Zu Vuong: Rachel.
+
+Kate Latham: have both promised they will send to me, so I… yeah, I'll do.
+
+Zu Vuong: Okay.
+
+Kate Latham: thing.
+
+Zu Vuong: Yeah, okay, perfect. The other piece is, the calendar for your organic social. So, I mean, I don't know if Corp will put this, but, one thing we… one thing the system does is it will create automated posts. I will say they're not the greatest.
+
+Kate Latham: Yep.
+
+Zu Vuong: But you can… at least it helps with volume and, like, frequency, and it's kind of based on, like, the themes of, like, the month. So, like, for example, like… If you want.
+
+Kate Latham: I was playing with this last… week, I think we have our big, event for kindergarten registration coming up next month, so I added, like, I did I think everything you can in here. I put it in the calendar, and filled out all the event information.
+
+Zu Vuong: Yeah.
+
+Kate Latham: So this is… yeah.
+
+Zu Vuong: Yeah, and so that… you can definitely do those manual posts. So, like, you scheduled this one, right? Like, for December 1st? Is that what it was?
+
+Kate Latham: Yes. Yeah, perfect. Yeah, yeah, oh yeah, that's from the Kindergarten Showcase.
+
+Zu Vuong: And you actually did it through here?
+
+Kate Latham: Yes.
+
+Zu Vuong: Cool! Amazing. And you did it for Google… Oh, you can't do it through a Google Business Profile, can you?
+
+Kate Latham: Oh, you know, I can put it on there as a post, yeah, through Yext. I can't on here, but I can go into Yext and… To Yext.
+
+Zu Vuong: to post. Okay.
+
+Kate Latham: Yep.
+
+Zu Vuong: Actually, we should be doing that if we have access to UREX, and we can do posting now. Okay, let me also… let me get back to that one, too, yikes.
+
+Kate Latham: Freepy eye, freak.
+
+Zu Vuong: GBP? Yeah, you can do that, because, essentially what you can do, too, if you're interested, is… here, I'll just set it up as an example, and then you can always feel like I'm gonna opt out of everything. And we'll do it for Burlington. So there's, like, all these, like, holiday faith observances awareness days, and sometimes these are nice to just bulk up some of your content for frequency purposes, and just activity. So, like, we could… let's… I always find, like, these, like, classroom ideas, like, pretty… good and innocent and, like, fine, or even, like, fun national days to include. You can… basically, what you're doing here in the calendar preferences is opting into the system auto-generating posts for you.
+
+Kate Latham: Yeah.
+
+Zu Vuong: If you do review each or skip all, it won't generate anything for you. So let's just, for fun and example, do the fun national holidays and classroom activities. to try. And so, what that means is, coming down here, this is kind of where you actually see what kind of different posts it will have. So, there's 85 in review. You've opted into… 403. Okay, well, maybe not. But basically what this means is, like, in, like, the opt-in, that means that you just… the system will generate a post for these really innocent… Random. House plan appreciated. Like, this is obviously not relevant, so you can always opt out. Yeah. So you can kind of see all year, or you can filter by month, so sometimes.
+
+Kate Latham: Yes.
+
+Zu Vuong: It's a little bit easier to go month to month. And then… If you want to opt out of anything, you can, and if you leave everything in review, it's just not going to generate anything, so that's perfectly fine. And then you can set a schedule. So, let's say we… let's turn it on, prepare Google posts automatically… oh, we don't have it connected, though. Either way. Either way, we'll just edit, because it doesn't matter if it's not connected, it's not going to do anything, but we'll do it for your Facebook and Instagram, at the very least. So you can kind of set a schedule. So you wanted to post, you want to post every day, for example, or just Monday through Friday? Or Sunday through Friday, but you can opt in and click in. It'll choose… you can choose what time of day, so 10… 10 a.m. You can choose the amount of posts it generates for you per week, depending on if it has enough. But 3 is the kind of the standard, and then, ideally, you can review it a month at a time, but I feel like there's a certain date you have to do it by. Just save that. And then confirm preferences, because if not, the system won't really generate anything for you. So once you do that, in the media poster right now, there's nothing… it usually would generate in the media poster. We should change this to the Google Business Profile, but we called it Media Poster. It will have posts for you to generate, or to review here. So… This is really just to opt-in to… Creating posts? Like, that calendar preference up here. And then you still have to approve everything before it gets published.
+
+Kate Latham: That makes sense.
+
+Zu Vuong: You have a chance. And it'll also start to populate in the calendar for you to view.
+
+Kate Latham: Awesome.
+
+Zu Vuong: And then the social poster is also something you can do, so… You can choose the center… We'll do the destination too, we'll add the Instagram as well. And then here, because you kind of already set your preferences, like those themes, you really just have to go in here and, again, set the cadence.
+
+Kate Latham: Okay, yeah.
+
+Zu Vuong: So, I will just do this. You can always change this. And save. And now that you've toggled this on, it will start to prepare some posts for you. same with this. Let's toggle it on… Save… And then in the social poster, you'll see it looks different. It'll start to generate posts for you to review, and I can kind of show you what… Am I in the admin? Here, let's pull this one up. Who has there? Active learning. Oops. I'll show you what it kind of looks like. So it also does depend on having photos in there, but… So you can see that the system has kind of started generating posts for them. So you can always see in the calendar, it starts to generate, like, I don't know, this is December 9th. You can see the post, they'll be specific to the… and it'll pull images from whatever… whatever is in the… M3 platform right now. So that's where the image optimization.
+
+Kate Latham: I think I need to work… I think I need to work on that, because I'm not sure… If everything…
+
+Zu Vuong: Yeah, and this is kind of random too, right?
+
+Kate Latham: I'm not… yeah, I'm not sure how much pulled in from Google Business, or from the Google,
+
+Zu Vuong: drive.
+
+Kate Latham: I've…
+
+Zu Vuong: We probably would have synced everything, but let's take, like… we're still working on this platform, it's a little backwards, but… so in the brand studio, at the bottom, so the cloud is essentially what the M3 platform pulls from. For images. And then it's actually a very specific folder, so within the client… cloud, client asset. And then for you, because the Burlington has all the three locations, you can actually specify, so let's go to Burlington. Images… This is where you can drop images, and this is probably where we synced all your images.
+
+Kate Latham: Got it.
+
+Zu Vuong: So that it'll pull into the image optimizer, and then you can do it per…
+
+Kate Latham: Clean it up a little bit, then.
+
+Zu Vuong: Yeah.
+
+Kate Latham: All three schools are here, so I.
+
+Zu Vuong: I'm like, this doesn't really need to be in there.
+
+Kate Latham: Right.
+
+Zu Vuong: This doesn't really need to be in there. I'll just delete some for you. Because either way, these are also sitting in your drive, and this is something that our… I think our team generated for you.
+
+Kate Latham: Yep, okay.
+
+Zu Vuong: Delete… Because essentially, yeah, it'll take photos from here, and then in the image optimizer, what it does… is it starts to tag. So you can see that it has preschool, indoor play, sensory play, If it's a child, it'll start tagging. Preschool. It tries to identify the age category, too.
+
+Kate Latham: Yep.
+
+Zu Vuong: Preschool underplay, and then that way you can actually start to filter to, like, by age group.
+
+Kate Latham: do we have?
+
+Zu Vuong: Yeah, exactly. And then the… once you're in there, the review section is images that, like, the system, the AI system was like, I'm not really sure what this is. So you can kind of opt it in or not, save and approve, or you can skip it.
+
+Kate Latham: Yeah.
+
+Zu Vuong: And then consent, I think everything was already consented, so you're good to go. But sometimes there will be some images that pop up as you're adding them that probably need consent. You can consent all of them, typically.
+
+Kate Latham: Okay.
+
+Zu Vuong: But yeah, that's what the media poster will pull from, so, is the image optimizer. Now, one thing you can do to save some time, if you have a Google Drive. with photos in it, is you can connect the Google Drive. And it should, in principle, also populate.
+
+Kate Latham: Okay. Okay, that makes sense.
+
+Zu Vuong: Yeah. But otherwise… Go to the cloud, go to the client asset. go to a specific location, you can drop and upload some photos to each location, from the Burlington, at the very least. And then this setup for the calendar, you'll want to do for the other locations as well.
+
+Kate Latham: Yep, that makes sense.
+
+Zu Vuong: Yeah. And then, I'm actually curious, the Partnership Builder is brand new to us, as in we just launched it, like, last week, or… so I haven't had a chance. Curious to know. If you test it out, let me know.
+
+Kate Latham: I will, yeah.
+
+Zu Vuong: Because essentially what I think this is, like, Bruce's also big view, is just kind of helping you kind of identify some partners and businesses around, and seeing… building some assets to help build that. Yeah.
+
+Kate Latham: Okay. And then, just so that you have it on your radar, I do not have any sort of timeline of when this is happening, but Primrose has announced that we will be ending our partnership with ProCare. Okay. Over to Line Leader.
+
+Zu Vuong: Oh, big news.
+
+Kate Latham: Yeah, yeah, so don't know when it's happening. Okay. But, at some point. that will be occurring. I think they said by the new school year, so sometime between now and September.
+
+Zu Vuong: Except, okay.
+
+Kate Latham: So…
+
+Zu Vuong: You know what? Line Leader's really robust, as in, like, they've definitely done a great, like, an overhaul of the user experience. At first, it was a little, like, a little older, but, the reporting, and especially, I think, for you, the reporting piece is really… is great. And then they have a CRM number that you can actually connect.
+
+Kate Latham: Integrated, awesome.
+
+Zu Vuong: Integrate, yeah. That's very cool.
+
+Kate Latham: Yeah.
+
+Zu Vuong: Okay, cool. Alright, so I will leave you with that, because I don't think there's anything else we can really integrate, because there's nothing…
+
+Kate Latham: Okay.
+
+Zu Vuong: And then I'll give you… I'll put a task in for you, for the Google… LSAs and what we need there.
+
+Kate Latham: Okay, that sounds good.
+
+Zu Vuong: Yeah. Anything else on your end?
+
+Kate Latham: No, this is great.
+
+Zu Vuong: Okay. Do you have any new creative assets from corporate or anything for the January enrollment?
+
+Kate Latham: Nothing that they announced, But yeah, let me… let me see if there's anything that they just, like, sort of quietly put up. And then, yeah, just our… our big focus for January is kindergarten. Okay. Yeah.
+
+Zu Vuong: Kindergarten… and do you… no promos or anything, for January and winter?
+
+Kate Latham: No.
+
+Zu Vuong: Kindergarten… Yeah, I'll, check in with our team to see if there's any other, creatives that we have ready for January enrollment or anything as we progress. Yeah.
+
+Kate Latham: Alright, thank you.
+
+Zu Vuong: talking to you, of course! I'm excited to test this LSA out and see.
+
+Kate Latham: I know.
+
+Zu Vuong: in.
+
+Kate Latham: Love it.
+
+Zu Vuong: Okay, alright, okay, talk to you soon.
+
+Kate Latham: Sure.
+
+Zu Vuong: Yeah, sounds good. Bye, Kate.`}</pre>
+                </div>
+
 
                 {/* July 15, 2026 — Paid Media Onboarding */}
                 <div style={{background:'#fff',border:'1px solid #e8eadf',borderRadius:8,overflow:'hidden'}}>
