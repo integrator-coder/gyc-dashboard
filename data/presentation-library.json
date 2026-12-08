@@ -1116,7 +1116,20 @@
       "source": "Jay / RoboNuggets — Anthropic Just Dropped 7 MASSIVE Claude Features",
       "sourceUrl": "https://youtu.be/OMfU5iq8Eik",
       "audience": "GYC sales, CX, operations, content, CRM, leadership, and AI builders",
-      "tags": ["training", "ai-strategy", "claude", "meetings", "whiteboards", "sheets", "data", "interactive-connectors", "custom-themes", "advisor", "limitations", "governance"],
+      "tags": [
+        "training",
+        "ai-strategy",
+        "claude",
+        "meetings",
+        "whiteboards",
+        "sheets",
+        "data",
+        "interactive-connectors",
+        "custom-themes",
+        "advisor",
+        "limitations",
+        "governance"
+      ],
       "addedDate": "2026-11-23",
       "docUrl": "https://docs.google.com/document/d/1MExyxfJXsF2pGUekM-CkPWiYtw5FZanY2LJCGIajXKk/edit",
       "notionUrl": "https://www.notion.so/421ca865e1978146aea5dee036298f41"
@@ -1133,8 +1146,18 @@
       "source": "GYC 2026 operating records and monthly summaries",
       "sourceUrl": null,
       "audience": "GYC all-hands",
-      "tags": ["all-hands", "year-in-review", "2026", "m3", "ai", "sales", "production", "team"],
-      "addedDate": "2026-12-08"
+      "tags": [
+        "all-hands",
+        "year-in-review",
+        "2026",
+        "m3",
+        "ai",
+        "sales",
+        "production",
+        "team"
+      ],
+      "addedDate": "2026-12-08",
+      "lastUpdated": "2026-12-08"
     }
   ]
 }
