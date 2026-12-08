@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T23:59:00.000Z",
+  "updatedAt": "2026-12-08T09:15:00.000Z",
   "resources": [
     {
       "id": "notion-training-hub",
@@ -1120,6 +1120,21 @@
       "addedDate": "2026-11-23",
       "docUrl": "https://docs.google.com/document/d/1MExyxfJXsF2pGUekM-CkPWiYtw5FZanY2LJCGIajXKk/edit",
       "notionUrl": "https://www.notion.so/421ca865e1978146aea5dee036298f41"
+    },
+    {
+      "id": "gyc-2026-year-in-review",
+      "module": null,
+      "category": "all-hands",
+      "title": "GYC 2026: Year in Review",
+      "description": "37-slide all-hands year-in-review deck covering GYC's 2026 reset, AI and M3 buildout, sales turn, production milestones, team contributions, pipeline pressure, and 2027 commitments.",
+      "url": "https://docs.google.com/presentation/d/19tAgrtJfstHx87krZoTYjZ9_mG5q4OpqV5cERygbRYk/edit",
+      "slideCount": 37,
+      "status": "live",
+      "source": "GYC 2026 operating records and monthly summaries",
+      "sourceUrl": null,
+      "audience": "GYC all-hands",
+      "tags": ["all-hands", "year-in-review", "2026", "m3", "ai", "sales", "production", "team"],
+      "addedDate": "2026-12-08"
     }
   ]
 }
